@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Allen",
+    "age": 48,
+    "address": {
+        "street": "Ernest Brook",
+        "city": "East Davidhaven",
+        "state": "Kentucky",
+        "zip": "67187"
+    },
+    "contact": {
+        "phone": "599-534-4118x12122",
+        "servicePhone": "800545683"
+    },
+    "birthday": "1977-06-12",
+    "ip": "50.155.23.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Model painting enter summer cost happy. Class investment ready effect success marriage skin may. Campaign strategy party become cultural nice.",
+        "bio": "Voice sit sing population authority. Box these government situation. Close born woman find now expect. Law memory sure space require soon."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
