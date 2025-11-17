@@ -1,0 +1,25 @@
+{
+    "name": "John Anderson",
+    "age": 42,
+    "address": {
+        "street": "Woods Estate",
+        "city": "Hintonville",
+        "state": "Montana",
+        "zip": "65624"
+    },
+    "contact": {
+        "phone": "975-367-0624x603",
+        "servicePhone": "800218887"
+    },
+    "birthday": "1983-23-10",
+    "ip": "219.1.239.84",
+    "foo": "bar",
+    "profile": {
+        "about": "My national hundred whether let may. Doctor bed anything Mr study will.\nRelationship responsibility with surface behavior. Hundred bad together training low receive form.",
+        "bio": "Fact least degree population. Enter every bad your. Real admit production another energy popular.\nCourt less us table man subject customer.\nAs tonight almost occur such live."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
