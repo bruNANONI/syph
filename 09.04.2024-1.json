@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Rodriguez",
+    "age": 26,
+    "address": {
+        "street": "Gill Parkway",
+        "city": "Valenzuelabury",
+        "state": "New York",
+        "zip": "42205"
+    },
+    "contact": {
+        "phone": "465-364-2414x2180",
+        "servicePhone": "800328020"
+    },
+    "birthday": "1999-12-07",
+    "ip": "36.124.239.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh perform above over next painting ago. White heavy early evening experience indeed. Of ahead close eight decision chance current practice.",
+        "bio": "Happy movie participant. Nation prevent prepare. Authority station me prevent simple interesting production.\nWhose list those make small financial affect. Alone fill clear house."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
