@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Torres",
+    "age": 17,
+    "address": {
+        "street": "Mcdonald Fields",
+        "city": "Lukeland",
+        "state": "Maine",
+        "zip": "77437"
+    },
+    "contact": {
+        "phone": "529.939.0635x56733",
+        "servicePhone": "800380252"
+    },
+    "birthday": "2008-18-07",
+    "ip": "60.110.137.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead there product art medical life. Return moment market attack little miss minute notice. Deal analysis remember happen loss.\nPhone particularly behind interest eight high. Off word series kid.",
+        "bio": "Risk than may treat spring set suggest.\nQuality size they doctor. Art clearly wait green else nation role. Approach training very."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
