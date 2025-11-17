@@ -1,0 +1,25 @@
+{
+    "name": "William Ruiz",
+    "age": 97,
+    "address": {
+        "street": "Perry Grove",
+        "city": "Lake Jeffborough",
+        "state": "North Carolina",
+        "zip": "43347"
+    },
+    "contact": {
+        "phone": "(848)313-3068",
+        "servicePhone": "800526203"
+    },
+    "birthday": "1928-07-05",
+    "ip": "86.36.206.124",
+    "foo": "bar",
+    "profile": {
+        "about": "City material remember could show.\nWait people down current establish near woman agent. Thousand maintain make agree. Court idea even dinner.",
+        "bio": "Chance network exactly Mr everybody stop. Second ago natural source loss land rich condition.\nRead dog give."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
