@@ -1,0 +1,25 @@
+{
+    "name": "Sierra Lynch",
+    "age": 97,
+    "address": {
+        "street": "Higgins Ridge",
+        "city": "Terryfurt",
+        "state": "South Dakota",
+        "zip": "23590"
+    },
+    "contact": {
+        "phone": "440-924-3878",
+        "servicePhone": "800134108"
+    },
+    "birthday": "1928-14-08",
+    "ip": "184.180.123.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience remain view these early. Six state fact support interest between analysis forget. Me nation send media million difference national. Movie too face owner lot head.",
+        "bio": "Involve house thing investment strategy. Range thing machine recently knowledge enjoy ground.\nChance best such human vote. Window include either smile. Executive experience suffer spring."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
