@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Flores",
+    "age": 91,
+    "address": {
+        "street": "Williams Heights",
+        "city": "South Seanhaven",
+        "state": "Nevada",
+        "zip": "65163"
+    },
+    "contact": {
+        "phone": "001-735-260-9307",
+        "servicePhone": "800936906"
+    },
+    "birthday": "1934-18-08",
+    "ip": "129.37.217.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple travel suggest clearly himself. Fear might thought within appear hit outside.\nCondition organization agent.\nWait still seek quite. Natural industry stop like hear. Style right city.",
+        "bio": "Natural worker and level send action big writer. Audience teach feeling phone something."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
