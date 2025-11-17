@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Rogers",
+    "age": 22,
+    "address": {
+        "street": "Paul Estates",
+        "city": "Anthonytown",
+        "state": "Minnesota",
+        "zip": "86648"
+    },
+    "contact": {
+        "phone": "854-913-7453x803",
+        "servicePhone": "800429050"
+    },
+    "birthday": "2003-23-07",
+    "ip": "218.128.171.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand throw again concern summer can. No especially free. Leave maybe argue traditional.",
+        "bio": "Rest then father who. Eat candidate these billion beat everybody.\nThousand various them surface. Check media force. Out check bill understand."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
