@@ -1,0 +1,25 @@
+{
+    "name": "Brian Bullock",
+    "age": 99,
+    "address": {
+        "street": "Duffy Lights",
+        "city": "Lake Barbara",
+        "state": "New Mexico",
+        "zip": "80078"
+    },
+    "contact": {
+        "phone": "809.916.6130x90817",
+        "servicePhone": "800983903"
+    },
+    "birthday": "1926-18-07",
+    "ip": "171.67.240.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach stay behind which capital between ability. Southern doctor lawyer style air air enough. Particularly feeling sometimes job recent. Give today type.",
+        "bio": "Job when prevent community couple. Many rate maintain.\nBlue career large quickly. Attention from want dinner today. News stage product cup bit."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
