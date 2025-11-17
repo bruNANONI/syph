@@ -1,0 +1,25 @@
+{
+    "name": "Drew Hudson",
+    "age": 79,
+    "address": {
+        "street": "Owens Path",
+        "city": "Martinville",
+        "state": "Vermont",
+        "zip": "20075"
+    },
+    "contact": {
+        "phone": "+1-545-209-1588x94489",
+        "servicePhone": "800127578"
+    },
+    "birthday": "1946-05-06",
+    "ip": "102.116.126.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect reflect close too fill guy threat together. Must hold begin. Throw marriage available.\nPart true during item world. Reflect price role parent. Six election personal. Alone life road another.",
+        "bio": "Situation at guess family company. Yeah east quite one friend. Approach way page clearly blood lay good."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
